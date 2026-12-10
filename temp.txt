@@ -1,2 +1,2 @@
 welcome to devops class
-welcome to aws class
+welcome to python class
